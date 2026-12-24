@@ -3,3 +3,4 @@ rebuild.log
 __pycache__/
 *.db
 *.log
+publish_daily.py
