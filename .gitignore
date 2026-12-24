@@ -1,0 +1,5 @@
+rebuild.cmd
+rebuild.log
+__pycache__/
+*.db
+*.log
