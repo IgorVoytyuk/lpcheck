@@ -11,6 +11,8 @@ This is NOT a wallet PnL tracker (Meteora's portfolio page, Geeklad, Hawksight a
 - `build_site.py` – writes `docs/index.html` and `docs/predictions.json`.
 - `METHOD.md` – formulas, assumptions, known biases.
 
+**Post:** [Does LP on Meteora earn money? (26 Dec 2026)](https://igorvoytyuk.github.io/lpcheck/lp-zero) 
+
 Status: early. Zero closed paper positions at the time of writing; no conclusion should be drawn until 100+ are closed. A negative result ("no edge after LVR") is an acceptable outcome and will be published as is.
 
 Not financial advice. MIT license.
